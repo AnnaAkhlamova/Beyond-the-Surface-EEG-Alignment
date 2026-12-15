@@ -34,7 +34,7 @@ train+validation. Chance: 0.5 / 2.5.
 - **Temperature matters:** raw intermediate layers are nearly collinear and need a very small InfoNCE temperature
   (τ ≈ 0.001–0.003, versus 0.03–0.07 for final embeddings). With τ tuned, centering is not needed for the CNN
   (it is for Ridge).
-- Exact numbers, tests and caveats are in the paper (`main_ijcnn.tex` while it is being written).
+- Exact numbers, tests and caveats are in the paper: [`paper/EEG_NeuralDec.pdf`](paper/EEG_NeuralDec.pdf).
 
 ## Repository layout
 
@@ -42,6 +42,7 @@ train+validation. Chance: 0.5 / 2.5.
 |---|---|
 | `eeg_data/` | Shared data loaders: `within_subject()`, `loso()`, preprocessing. See [`eeg_data/README.md`](eeg_data/README.md). |
 | `preproc_out/` | Fixed split and preprocessing statistics (`split_concepts.json`, `preproc_stats.json`) and the preprocessing analyses. Do not edit by hand. |
+| `paper/` | The paper as a PDF (`EEG_NeuralDec.pdf`). |
 | `scripts/download_osf.py` | Downloads THINGS-EEG2 from OSF and lays it out as the code expects. |
 | `notebooks/` | Colab notebooks, listed below. |
 
@@ -108,7 +109,7 @@ from eeg_data.within_subject import within_subject
 from eeg_data.loso import loso
 
 configure(repo_id='things-eeg2/things-eeg2-preprocessed',
-          config_dir='/content/Neural_decoding_eeg_image/preproc_out')   # required: the default path is configs/
+          config_dir='/content/Neural_decoding_eeg_image/preproc_out')   # optional: preproc_out/ of the repository is the default
 print(info())      # config_id must be 03e3ad5453bd for everyone
 
 d = within_subject('sub-01')             # X_train (14890, 17, 60), X_val (1650, 17, 60)
@@ -124,7 +125,7 @@ L = loso('sub-01')                       # 7 training subjects, 2 validation sub
    If `split_concepts.json` and `preproc_stats.json` are missing in the Drive folder, they are fetched from
    `preproc_out/` of this repository.
 4. `Layer_CKA_RSA.ipynb` — layer analysis (reads `layer_sweep_cnn.csv` from step 3 if present).
-5. Optional: `EEG_CNN_train_63ch.ipynb` (63 channels), which currently reads the EEG from Hugging Face only.
+5. Optional: `EEG_CNN_train_63ch.ipynb` (63 channels); it also accepts `EEG_LOCAL_ROOT` (data from `scripts/download_osf.py --channels 63`).
 
 ## Data and protocol
 
