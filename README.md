@@ -1,6 +1,6 @@
-# Which image embeddings align best with EEG, and do they transfer to a new person?
+# Beyond the Surface: What Do Visual Representations Reveal About EEG Alignment?
 
-Course project on THINGS-EEG2. We train an EEG encoder to match frozen image embeddings and test it with
+We train an EEG encoder to match frozen image embeddings and test it with
 200-way zero-shot image retrieval: given the EEG recorded while a person looked at one of 200 test images,
 find that image.
 
@@ -30,7 +30,9 @@ train+validation. Chance: 0.5 / 2.5.
 
 - **H1 (final embeddings):** within subject CLIP beats DINOv2 by 8.0 pp (10 of 10 subjects, Wilcoxon p = 0.002).
   The ranking depends on the layer: CLIP layer 5 and DINOv2 layer 4 are about equally good.
-- **H2:** every subject stays far above chance on a new subject.
+- **H2:** CNN retrieval accuracy drops in the
+  leave-one-subject-out setting but remains well
+  above chance.
 - **Temperature matters:** raw intermediate layers are nearly collinear and need a very small InfoNCE temperature
   (τ ≈ 0.001–0.003, versus 0.03–0.07 for final embeddings). With τ tuned, centering is not needed for the CNN
   (it is for Ridge).
@@ -96,24 +98,32 @@ import eeg_data
 eeg_data.configure(local_root='/data/things_eeg2', config_dir='preproc_out')   # shared loaders
 ```
 
-**B. From the team's Hugging Face copy** (private; needs a Colab Secret `HF_TOKEN`): the notebooks read
-`things-eeg2/things-eeg2-preprocessed` by default.
+**B. From Hugging Face (optional).** The notebooks
+also support loading data from Hugging Face.
+For anonymous review and reproducibility, use
+the public OSF download described above.
 
 ### Using the loaders
+Download the repository from the anonymous review link
+and extract it to `/content/Neural_decoding_eeg_image`.
 
 ```python
-!git clone https://github.com/AnnaAkhlamova/Neural_decoding_eeg_image.git /content/Neural_decoding_eeg_image
-import sys; sys.path.insert(0, '/content/Neural_decoding_eeg_image')
+import sys
+sys.path.insert(0, '/content/Neural_decoding_eeg_image')
+
 from eeg_data.common import configure, info
 from eeg_data.within_subject import within_subject
 from eeg_data.loso import loso
 
-configure(repo_id='things-eeg2/things-eeg2-preprocessed',
-          config_dir='/content/Neural_decoding_eeg_image/preproc_out')   # optional: preproc_out/ of the repository is the default
-print(info())      # config_id must be 03e3ad5453bd for everyone
+configure(
+    local_root='/data/things_eeg2',
+    config_dir='/content/Neural_decoding_eeg_image/preproc_out'
+)
 
-d = within_subject('sub-01')             # X_train (14890, 17, 60), X_val (1650, 17, 60)
-L = loso('sub-01')                       # 7 training subjects, 2 validation subjects
+print(info()) # config_id must be 03e3ad5453bd for everyone
+
+d = within_subject('sub-01')
+L = loso('sub-01')
 ```
 
 ### Order to reproduce the results
@@ -139,13 +149,3 @@ L = loso('sub-01')                       # 7 training subjects, 2 validation sub
   The new subject is normalised with statistics pooled over the training subjects (7 during selection, the 9
   other subjects in the final train+validation refit).
 - The 200 test images are used only once, for the final evaluation.
-
-## Team
-
-| Member | Responsibility |
-|---|---|
-| Anna | EEG preprocessing, splits, EDA, repository structure |
-| Daryna | CLIP and DINOv2 embeddings, Ridge baseline and experiments |
-| Liliia | EEG encoder and InfoNCE loss |
-| Mariana | Evaluation, run script, results tables |
-| Oksana | Training loop, shared configuration, tuning |
