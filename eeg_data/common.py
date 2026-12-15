@@ -21,7 +21,9 @@ _settings = dict(
     hf_token=os.environ.get('HF_TOKEN'),
     local_root=os.environ.get('EEG_LOCAL_ROOT') or os.environ.get('EDA_LOCAL_ROOT'),   # folder that mirrors the repo (eeg/17ch/..., images/...)
     work_dir=os.environ.get('EEG_WORK') or os.path.join(tempfile.gettempdir(), 'eeg_work'),
-    config_dir=os.environ.get('EEG_CONFIG_DIR') or os.path.join(_REPO_ROOT, 'configs'),
+    config_dir=os.environ.get('EEG_CONFIG_DIR') or next(            # the tracked folder of this repository (configs/ = an old copy)
+        (p for p in (os.path.join(_REPO_ROOT, 'preproc_out'), os.path.join(_REPO_ROOT, 'configs')) if os.path.exists(os.path.join(p, 'split_concepts.json'))),
+        os.path.join(_REPO_ROOT, 'preproc_out')),
 )
 
 

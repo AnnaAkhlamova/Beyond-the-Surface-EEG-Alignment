@@ -61,9 +61,19 @@ train+validation. Chance: 0.5 / 2.5.
 
 ## Setup
 
-The notebooks are written for Google Colab (GPU T4 or better for the CNN and the embeddings; High-RAM for Ridge).
-Outputs go to `MyDrive/Neural-Decoding/` on Google Drive. Each notebook resumes from what is already there,
-so after a disconnect run all cells again.
+The notebooks are written for Google Colab (GPU T4 or better for the CNN and the embeddings; High-RAM for Ridge)
+but also run elsewhere. Python packages: [`requirements.txt`](requirements.txt). Code license: [`LICENSE`](LICENSE)
+(the data have their own, see below).
+
+Three environment variables, all optional (set them before the first cell):
+
+| Variable | Meaning | Default |
+|---|---|---|
+| `NEURAL_DECODING_OUT` | the single output folder of all notebooks (embeddings, layer features, results CSVs) | `/content/drive/MyDrive/Neural-Decoding` (Google Drive is mounted only when this is not set) |
+| `EEG_LOCAL_ROOT` | folder with the EEG and images made by `scripts/download_osf.py`; used in place and never deleted | not set: download from Hugging Face |
+| `EEG_WORK` | scratch folder for downloaded and unpacked files | `/content` |
+
+Each notebook resumes from what is already in the output folder, so after a disconnect run all cells again.
 
 ### Getting the data
 
