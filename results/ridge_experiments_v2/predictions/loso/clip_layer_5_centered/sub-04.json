@@ -1,0 +1,10 @@
+{
+  "setting": "loso",
+  "subject": "sub-04",
+  "target": "clip_layer_5_centered",
+  "alpha": 10000.0,
+  "top1": 0.055,
+  "top5": 0.16,
+  "pair2": 0.8269849246231157,
+  "mean_rank": 35.43
+}

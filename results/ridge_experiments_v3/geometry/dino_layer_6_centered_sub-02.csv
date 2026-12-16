@@ -1,0 +1,2 @@
+encoder,layer,centered,target,subject,n_images,anisotropy,effective_rank,rsa
+dino,6,True,dino_layer_6_centered,sub-02,14890,0.0013319610171150728,58.361750000635425,0.041180893495136824

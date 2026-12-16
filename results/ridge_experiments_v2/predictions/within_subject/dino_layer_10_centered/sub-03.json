@@ -1,0 +1,10 @@
+{
+  "setting": "within_subject",
+  "subject": "sub-03",
+  "target": "dino_layer_10_centered",
+  "alpha": 1000.0,
+  "top1": 0.205,
+  "top5": 0.485,
+  "pair2": 0.9150502512562815,
+  "mean_rank": 17.905
+}

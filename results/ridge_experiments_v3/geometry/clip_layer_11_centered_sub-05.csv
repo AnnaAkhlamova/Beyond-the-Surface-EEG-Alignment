@@ -1,0 +1,2 @@
+encoder,layer,centered,target,subject,n_images,anisotropy,effective_rank,rsa
+clip,11,True,clip_layer_11_centered,sub-05,14890,0.0003118155146779278,227.5708820214461,0.03414886958046291

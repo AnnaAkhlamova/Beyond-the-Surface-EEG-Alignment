@@ -1,0 +1,11 @@
+profile,centered,encoder,peak_layer,peak_top1
+within_subject,False,clip,4,10.478787878787877
+within_subject,False,dino,3,10.16363636363636
+within_subject,True,clip,5,17.509090909090904
+within_subject,True,dino,4,17.569696969696967
+loso,False,clip,4,2.736363636363632
+loso,False,dino,F,3.5818181818181785
+loso,True,clip,6,4.324242424242418
+loso,True,dino,10,4.51212121212121
+cnn_within,True,clip,5,26.040403395891182
+cnn_within,True,dino,4,27.858584970235817

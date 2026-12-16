@@ -1,0 +1,9 @@
+setting,target,val_top1,test_top1,val_rank,test_rank,encoder,layer,centered
+within_subject,dino_layer_4_centered,0.17569696969696966,0.2745,1.0,3.0,dino,4,True
+within_subject,clip_layer_5_centered,0.17509090909090905,0.305,2.0,1.0,clip,5,True
+within_subject,clip_layer_4,0.10478787878787876,0.1135,23.0,27.0,clip,4,False
+within_subject,dino_layer_3,0.10163636363636361,0.077,26.0,35.0,dino,3,False
+loso,dino_layer_10_centered,0.045121212121212104,0.0455,1.0,11.0,dino,10,True
+loso,clip_layer_6_centered,0.04324242424242418,0.05500000000000001,5.0,1.0,clip,6,True
+loso,dino_layer_3,0.02787878787878782,0.0165,28.0,42.0,dino,3,False
+loso,clip_layer_4,0.02736363636363632,0.0185,30.0,33.0,clip,4,False

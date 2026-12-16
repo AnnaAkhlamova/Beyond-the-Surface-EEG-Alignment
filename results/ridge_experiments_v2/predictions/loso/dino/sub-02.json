@@ -1,0 +1,10 @@
+{
+  "setting": "loso",
+  "subject": "sub-02",
+  "target": "dino",
+  "alpha": 1000.0,
+  "top1": 0.03,
+  "top5": 0.07,
+  "pair2": 0.6925628140703517,
+  "mean_rank": 62.18
+}

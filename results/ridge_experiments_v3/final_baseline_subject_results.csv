@@ -1,0 +1,161 @@
+setting,encoder,configuration,target,subject,top1,top5,pair2,mean_rank
+within_subject,clip,Original baseline,clip,sub-01,0.01,0.115,0.721356783919598,56.45
+within_subject,clip,Original baseline,clip,sub-02,0.015,0.1,0.7082412060301507,59.06
+within_subject,clip,Original baseline,clip,sub-03,0.015,0.11,0.7198492462311558,56.75
+within_subject,clip,Original baseline,clip,sub-04,0.02,0.12,0.7279396984924622,55.14
+within_subject,clip,Original baseline,clip,sub-05,0.005,0.085,0.6947738693467336,61.74
+within_subject,clip,Original baseline,clip,sub-06,0.01,0.125,0.7214824120603015,56.425
+within_subject,clip,Original baseline,clip,sub-07,0.025,0.105,0.7255276381909548,55.62
+within_subject,clip,Original baseline,clip,sub-08,0.025,0.11,0.744924623115578,51.76
+within_subject,clip,Original baseline,clip,sub-09,0.01,0.095,0.7000753768844221,60.685
+within_subject,clip,Original baseline,clip,sub-10,0.02,0.15,0.7630150753768845,48.16
+within_subject,clip,Centered baseline,clip_centered,sub-01,0.185,0.415,0.9079899497487438,19.31
+within_subject,clip,Centered baseline,clip_centered,sub-02,0.15,0.34,0.8820100502512562,24.48
+within_subject,clip,Centered baseline,clip_centered,sub-03,0.165,0.41,0.9037185929648244,20.16
+within_subject,clip,Centered baseline,clip_centered,sub-04,0.2,0.44,0.9149497487437184,17.925
+within_subject,clip,Centered baseline,clip_centered,sub-05,0.1,0.305,0.850678391959799,30.715
+within_subject,clip,Centered baseline,clip_centered,sub-06,0.17,0.455,0.915,17.915
+within_subject,clip,Centered baseline,clip_centered,sub-07,0.15,0.43,0.8975628140703518,21.385
+within_subject,clip,Centered baseline,clip_centered,sub-08,0.2,0.47,0.9239698492462312,16.13
+within_subject,clip,Centered baseline,clip_centered,sub-09,0.18,0.42,0.9130150753768844,18.31
+within_subject,clip,Centered baseline,clip_centered,sub-10,0.205,0.455,0.9187939698492462,17.16
+within_subject,clip,Best original layer,clip_layer_4,sub-01,0.17,0.31,0.8494723618090453,30.955
+within_subject,clip,Best original layer,clip_layer_4,sub-02,0.085,0.295,0.8259045226130654,35.645
+within_subject,clip,Best original layer,clip_layer_4,sub-03,0.105,0.295,0.8403517587939698,32.77
+within_subject,clip,Best original layer,clip_layer_4,sub-04,0.095,0.27,0.8099748743718592,38.815
+within_subject,clip,Best original layer,clip_layer_4,sub-05,0.065,0.27,0.8160050251256282,37.615
+within_subject,clip,Best original layer,clip_layer_4,sub-06,0.13,0.365,0.8676884422110553,27.33
+within_subject,clip,Best original layer,clip_layer_4,sub-07,0.12,0.34,0.8434170854271358,32.16
+within_subject,clip,Best original layer,clip_layer_4,sub-08,0.125,0.34,0.8677638190954774,27.315
+within_subject,clip,Best original layer,clip_layer_4,sub-09,0.11,0.27,0.8183417085427135,37.15
+within_subject,clip,Best original layer,clip_layer_4,sub-10,0.13,0.335,0.8587939698492464,29.1
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-01,0.34,0.715,0.968643216080402,7.24
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-02,0.29,0.61,0.9632663316582916,8.31
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-03,0.29,0.61,0.9657537688442211,7.815
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-04,0.25,0.545,0.9499497487437186,10.96
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-05,0.24,0.55,0.9514572864321608,10.66
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-06,0.295,0.625,0.9677638190954776,7.415
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-07,0.325,0.66,0.9630653266331656,8.35
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-08,0.365,0.695,0.9711306532663316,6.745
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-09,0.33,0.605,0.9553015075376884,9.895
+within_subject,clip,Best centered layer,clip_layer_5_centered,sub-10,0.325,0.66,0.9662814070351758,7.71
+within_subject,dino,Original baseline,dino,sub-01,0.07,0.225,0.8306532663316583,34.7
+within_subject,dino,Original baseline,dino,sub-02,0.055,0.22,0.82035175879397,36.75
+within_subject,dino,Original baseline,dino,sub-03,0.1,0.3,0.8418341708542714,32.475
+within_subject,dino,Original baseline,dino,sub-04,0.09,0.24,0.8352010050251257,33.795
+within_subject,dino,Original baseline,dino,sub-05,0.045,0.14,0.7726884422110554,46.235
+within_subject,dino,Original baseline,dino,sub-06,0.075,0.275,0.8414070351758796,32.56
+within_subject,dino,Original baseline,dino,sub-07,0.09,0.275,0.8476381909547739,31.32
+within_subject,dino,Original baseline,dino,sub-08,0.115,0.315,0.8546984924623117,29.915
+within_subject,dino,Original baseline,dino,sub-09,0.1,0.215,0.8266331658291457,35.5
+within_subject,dino,Original baseline,dino,sub-10,0.115,0.325,0.8662311557788945,27.62
+within_subject,dino,Centered baseline,dino_centered,sub-01,0.13,0.41,0.9134673366834172,18.22
+within_subject,dino,Centered baseline,dino_centered,sub-02,0.145,0.455,0.9162562814070352,17.665
+within_subject,dino,Centered baseline,dino_centered,sub-03,0.165,0.44,0.916356783919598,17.645
+within_subject,dino,Centered baseline,dino_centered,sub-04,0.13,0.365,0.915929648241206,17.73
+within_subject,dino,Centered baseline,dino_centered,sub-05,0.125,0.33,0.8968341708542712,21.53
+within_subject,dino,Centered baseline,dino_centered,sub-06,0.165,0.47,0.9234673366834172,16.23
+within_subject,dino,Centered baseline,dino_centered,sub-07,0.135,0.425,0.9264824120603016,15.63
+within_subject,dino,Centered baseline,dino_centered,sub-08,0.215,0.47,0.9305276381909549,14.825
+within_subject,dino,Centered baseline,dino_centered,sub-09,0.155,0.445,0.9209296482412062,16.735
+within_subject,dino,Centered baseline,dino_centered,sub-10,0.165,0.415,0.9255778894472364,15.81
+within_subject,dino,Best original layer,dino_layer_3,sub-01,0.085,0.315,0.8552261306532664,29.81
+within_subject,dino,Best original layer,dino_layer_3,sub-02,0.07,0.245,0.8417085427135679,32.5
+within_subject,dino,Best original layer,dino_layer_3,sub-03,0.075,0.26,0.8562060301507537,29.615
+within_subject,dino,Best original layer,dino_layer_3,sub-04,0.06,0.225,0.818819095477387,37.055
+within_subject,dino,Best original layer,dino_layer_3,sub-05,0.055,0.255,0.8395728643216082,32.925
+within_subject,dino,Best original layer,dino_layer_3,sub-06,0.085,0.355,0.8868592964824121,23.515
+within_subject,dino,Best original layer,dino_layer_3,sub-07,0.095,0.28,0.8504020100502513,30.77
+within_subject,dino,Best original layer,dino_layer_3,sub-08,0.105,0.345,0.8802010050251258,24.84
+within_subject,dino,Best original layer,dino_layer_3,sub-09,0.045,0.205,0.8346733668341707,33.9
+within_subject,dino,Best original layer,dino_layer_3,sub-10,0.095,0.285,0.8627889447236181,28.305
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-01,0.305,0.635,0.9645226130653266,8.06
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-02,0.23,0.545,0.9486180904522614,11.225
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-03,0.27,0.545,0.9511557788944724,10.72
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-04,0.245,0.525,0.9486683417085428,11.215
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-05,0.245,0.525,0.9462311557788944,11.7
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-06,0.275,0.615,0.96356783919598,8.25
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-07,0.28,0.6,0.955427135678392,9.87
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-08,0.34,0.625,0.9671859296482412,7.53
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-09,0.26,0.575,0.9485929648241208,11.23
+within_subject,dino,Best centered layer,dino_layer_4_centered,sub-10,0.295,0.675,0.9628391959798996,8.395
+loso,clip,Original baseline,clip,sub-01,0.01,0.05,0.5937688442211055,81.84
+loso,clip,Original baseline,clip,sub-02,0.005,0.05,0.5902763819095478,82.535
+loso,clip,Original baseline,clip,sub-03,0.005,0.04,0.580427135678392,84.495
+loso,clip,Original baseline,clip,sub-04,0.005,0.045,0.5741457286432161,85.745
+loso,clip,Original baseline,clip,sub-05,0.005,0.05,0.5817587939698492,84.23
+loso,clip,Original baseline,clip,sub-06,0.005,0.06,0.6168090452261307,77.255
+loso,clip,Original baseline,clip,sub-07,0.01,0.065,0.6128643216080402,78.04
+loso,clip,Original baseline,clip,sub-08,0.005,0.05,0.6108040201005025,78.45
+loso,clip,Original baseline,clip,sub-09,0.005,0.03,0.5787437185929648,84.83
+loso,clip,Original baseline,clip,sub-10,0.005,0.065,0.6533165829145728,69.99
+loso,clip,Centered baseline,clip_centered,sub-01,0.03,0.16,0.7581658291457286,49.125
+loso,clip,Centered baseline,clip_centered,sub-02,0.065,0.2,0.7940201005025125,41.99
+loso,clip,Centered baseline,clip_centered,sub-03,0.035,0.1,0.7596482412060301,48.83
+loso,clip,Centered baseline,clip_centered,sub-04,0.055,0.185,0.769572864321608,46.855
+loso,clip,Centered baseline,clip_centered,sub-05,0.045,0.16,0.781356783919598,44.51
+loso,clip,Centered baseline,clip_centered,sub-06,0.015,0.12,0.7447989949748743,51.785
+loso,clip,Centered baseline,clip_centered,sub-07,0.03,0.125,0.7241959798994975,55.885
+loso,clip,Centered baseline,clip_centered,sub-08,0.045,0.16,0.7497236180904523,50.805
+loso,clip,Centered baseline,clip_centered,sub-09,0.035,0.16,0.7294723618090453,54.835
+loso,clip,Centered baseline,clip_centered,sub-10,0.08,0.2,0.8045979899497487,39.885
+loso,clip,Best original layer,clip_layer_4,sub-01,0.01,0.09,0.6924120603015075,62.21
+loso,clip,Best original layer,clip_layer_4,sub-02,0.015,0.07,0.6656030150753769,67.545
+loso,clip,Best original layer,clip_layer_4,sub-03,0.01,0.075,0.6536934673366833,69.915
+loso,clip,Best original layer,clip_layer_4,sub-04,0.02,0.085,0.6615829145728642,68.345
+loso,clip,Best original layer,clip_layer_4,sub-05,0.01,0.09,0.6419597989949749,72.25
+loso,clip,Best original layer,clip_layer_4,sub-06,0.045,0.12,0.7245979899497488,55.805
+loso,clip,Best original layer,clip_layer_4,sub-07,0.025,0.14,0.7062311557788945,59.46
+loso,clip,Best original layer,clip_layer_4,sub-08,0.015,0.125,0.717035175879397,57.31
+loso,clip,Best original layer,clip_layer_4,sub-09,0.02,0.1,0.6520100502512562,70.25
+loso,clip,Best original layer,clip_layer_4,sub-10,0.015,0.16,0.7280150753768845,55.125
+loso,clip,Best centered layer,clip_layer_6_centered,sub-01,0.05,0.185,0.8371608040201005,33.405
+loso,clip,Best centered layer,clip_layer_6_centered,sub-02,0.065,0.175,0.8197236180904522,36.875
+loso,clip,Best centered layer,clip_layer_6_centered,sub-03,0.055,0.14,0.8127386934673367,38.265
+loso,clip,Best centered layer,clip_layer_6_centered,sub-04,0.045,0.12,0.8167336683417085,37.47
+loso,clip,Best centered layer,clip_layer_6_centered,sub-05,0.04,0.145,0.8062060301507538,39.565
+loso,clip,Best centered layer,clip_layer_6_centered,sub-06,0.07,0.205,0.8198743718592965,36.845
+loso,clip,Best centered layer,clip_layer_6_centered,sub-07,0.06,0.17,0.8113065326633166,38.55
+loso,clip,Best centered layer,clip_layer_6_centered,sub-08,0.05,0.175,0.8267085427135679,35.485
+loso,clip,Best centered layer,clip_layer_6_centered,sub-09,0.02,0.105,0.7703266331658292,46.705
+loso,clip,Best centered layer,clip_layer_6_centered,sub-10,0.095,0.26,0.8514824120603015,30.555
+loso,dino,Original baseline,dino,sub-01,0.01,0.09,0.6996733668341709,60.765
+loso,dino,Original baseline,dino,sub-02,0.03,0.07,0.6925628140703517,62.18
+loso,dino,Original baseline,dino,sub-03,0.015,0.055,0.633140703517588,74.005
+loso,dino,Original baseline,dino,sub-04,0.015,0.07,0.6824120603015075,64.2
+loso,dino,Original baseline,dino,sub-05,0.015,0.07,0.6613316582914572,68.395
+loso,dino,Original baseline,dino,sub-06,0.025,0.105,0.6917336683417085,62.345
+loso,dino,Original baseline,dino,sub-07,0.01,0.07,0.720427135678392,56.635
+loso,dino,Original baseline,dino,sub-08,0.035,0.115,0.697462311557789,61.205
+loso,dino,Original baseline,dino,sub-09,0.02,0.06,0.6562562814070353,69.405
+loso,dino,Original baseline,dino,sub-10,0.045,0.11,0.7288693467336682,54.955
+loso,dino,Centered baseline,dino_centered,sub-01,0.07,0.165,0.7780653266331657,45.165
+loso,dino,Centered baseline,dino_centered,sub-02,0.06,0.22,0.8161809045226129,37.58
+loso,dino,Centered baseline,dino_centered,sub-03,0.02,0.115,0.7517587939698492,50.4
+loso,dino,Centered baseline,dino_centered,sub-04,0.045,0.19,0.8130150753768843,38.21
+loso,dino,Centered baseline,dino_centered,sub-05,0.05,0.145,0.800753768844221,40.65
+loso,dino,Centered baseline,dino_centered,sub-06,0.05,0.15,0.7659798994974875,47.57
+loso,dino,Centered baseline,dino_centered,sub-07,0.045,0.13,0.767462311557789,47.275
+loso,dino,Centered baseline,dino_centered,sub-08,0.05,0.175,0.7802261306532664,44.735
+loso,dino,Centered baseline,dino_centered,sub-09,0.06,0.135,0.7565577889447236,49.445
+loso,dino,Centered baseline,dino_centered,sub-10,0.055,0.2,0.8277638190954774,35.275
+loso,dino,Best original layer,dino_layer_3,sub-01,0.01,0.07,0.6933165829145729,62.03
+loso,dino,Best original layer,dino_layer_3,sub-02,0.015,0.08,0.6834170854271358,64.0
+loso,dino,Best original layer,dino_layer_3,sub-03,0.0,0.075,0.678467336683417,64.985
+loso,dino,Best original layer,dino_layer_3,sub-04,0.02,0.065,0.6853517587939697,63.615
+loso,dino,Best original layer,dino_layer_3,sub-05,0.005,0.075,0.6508793969849248,70.475
+loso,dino,Best original layer,dino_layer_3,sub-06,0.02,0.135,0.7566582914572865,49.425
+loso,dino,Best original layer,dino_layer_3,sub-07,0.025,0.105,0.715075376884422,57.7
+loso,dino,Best original layer,dino_layer_3,sub-08,0.025,0.115,0.7439195979899499,51.96
+loso,dino,Best original layer,dino_layer_3,sub-09,0.01,0.065,0.6785678391959798,64.965
+loso,dino,Best original layer,dino_layer_3,sub-10,0.035,0.15,0.7368341708542714,53.37
+loso,dino,Best centered layer,dino_layer_10_centered,sub-01,0.03,0.145,0.7598492462311558,48.79
+loso,dino,Best centered layer,dino_layer_10_centered,sub-02,0.045,0.17,0.7871105527638191,43.365
+loso,dino,Best centered layer,dino_layer_10_centered,sub-03,0.055,0.15,0.7516331658291457,50.425
+loso,dino,Best centered layer,dino_layer_10_centered,sub-04,0.045,0.185,0.7826130653266332,44.26
+loso,dino,Best centered layer,dino_layer_10_centered,sub-05,0.06,0.155,0.7632412060301508,48.115
+loso,dino,Best centered layer,dino_layer_10_centered,sub-06,0.04,0.115,0.7540954773869346,49.935
+loso,dino,Best centered layer,dino_layer_10_centered,sub-07,0.035,0.13,0.7296984924623114,54.79
+loso,dino,Best centered layer,dino_layer_10_centered,sub-08,0.04,0.17,0.7659045226130652,47.585
+loso,dino,Best centered layer,dino_layer_10_centered,sub-09,0.03,0.125,0.7054522613065327,59.615
+loso,dino,Best centered layer,dino_layer_10_centered,sub-10,0.075,0.245,0.8239447236180905,36.035

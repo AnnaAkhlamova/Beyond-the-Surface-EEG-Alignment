@@ -1,0 +1,10 @@
+{
+  "setting": "within_subject",
+  "subject": "sub-08",
+  "target": "clip_layer_10_centered",
+  "alpha": 100.0,
+  "top1": 0.21,
+  "top5": 0.515,
+  "pair2": 0.9376633165829145,
+  "mean_rank": 13.405
+}

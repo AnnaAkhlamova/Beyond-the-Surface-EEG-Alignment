@@ -1,0 +1,7 @@
+setting,encoder,n_layers,spearman
+loso,both,24,-0.4810626654067186
+loso,clip,12,-0.4378290427114664
+loso,dino,12,-0.5174825174825175
+within_subject,both,24,0.11316655230740337
+within_subject,clip,12,0.055944055944055944
+within_subject,dino,12,0.21127284456119966

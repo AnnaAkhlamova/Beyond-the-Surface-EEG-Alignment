@@ -1,0 +1,9 @@
+setting,comparison,n,delta_pp,wins,p,p_holm
+loso,cnn-dino − cnn-clip,10,-1.17,3/10,0.10546875,0.2109375
+loso,ridge-dino − ridge-clip,10,-0.95,2/10,0.125,0.2109375
+loso,cnn-dino − ridge-dino,10,3.6,8/10,0.01953125,0.05859375
+loso,cnn-clip − ridge-clip,10,3.82,9/10,0.00390625,0.015625
+within,cnn-dino − cnn-clip,10,-0.08,6/10,1.0,1.0
+within,ridge-dino − ridge-clip,10,-3.05,1/10,0.005859375,0.01171875
+within,cnn-dino − ridge-dino,10,10.14,10/10,0.001953125,0.0078125
+within,cnn-clip − ridge-clip,10,7.17,10/10,0.001953125,0.0078125
